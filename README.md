@@ -1,16 +1,17 @@
-## Hi there 👋
+୨୧ ──────────────── ୨୧
 
-<!--
-**thithiassis/thithiassis** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Ooii, me chamo Thiago!!! bem vindo(a) ao meu github
 
-Here are some ideas to get you started:
+Sou estudante da Escola Maria Carmen e atualmente estou cursando o 1º ano do Ensino Médio, na área de Desenvolvimento de Sistemas.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Tenho interesse em tecnologia e programação, buscando aprender novas habilidades e desenvolver meus conhecimentos na área. Estou começando minha jornada no desenvolvimento de software e pretendo aprimorar minhas habilidades por meio de estudos e projetos práticos.
+
+୨୧ Sobre este perfil:
+
+Aqui compartilho meus projetos, atividades e aprendizados durante minha formação em Desenvolvimento de Sistemas.
+
+✧ ──────────────── ✧
+
+*Em constante aprendizado e evolução.*
+
+୨୧ ──────────────── ୨୧
